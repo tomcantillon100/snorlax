@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Snorlax | zapdoas.com</title>
+  <meta name="description" content="Snorlax is asleep. Play the flute to wake it up.">
+  <meta name="theme-color" content="#2c1739">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://snorlax.zapdoas.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://snorlax.zapdoas.com/">
+  <meta property="og:title" content="Snorlax">
+  <meta property="og:description" content="It's asleep. Play the flute to wake it up.">
+  <meta property="og:image" content="https://snorlax.zapdoas.com/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="asleep">
+
+<main>
+
+  <!-- ============ THE BED ============ -->
+  <section class="bed">
+    <h1><span>SNOR</span><span>LAX</span></h1>
+    <div class="view" aria-hidden="true"><canvas id="bed"></canvas><i class="z">z</i><i class="z">z</i><i class="z">Z</i></div>
+    <div class="panel">
+      <p class="status" aria-live="polite">Fast asleep. Play all five notes, left to right, to wake it.</p>
+      <div class="flute" role="group" aria-label="Flute">
+        <button type="button" data-note="1" aria-label="Note 1"></button>
+        <button type="button" data-note="2" aria-label="Note 2"></button>
+        <button type="button" data-note="3" aria-label="Note 3"></button>
+        <button type="button" data-note="4" aria-label="Note 4"></button>
+        <button type="button" data-note="5" aria-label="Note 5"></button>
+      </div>
+      <button type="button" class="snore" aria-pressed="false">Snoring off</button>
+    </div>
+  </section>
+
+
+  <!-- ============ CARE LABEL ============ -->
+  <section class="ticking">
+    <div class="label">
+      <h2 style="--w:129.7">Snorlax</h2>
+      <p class="lead">100% Normal type</p>
+      <dl class="stats">
+        <div style="--v:160"><dt>HP</dt><dd>160</dd></div>
+        <div style="--v:110"><dt>Attack</dt><dd>110</dd></div>
+        <div style="--v:65"><dt>Defense</dt><dd>65</dd></div>
+        <div style="--v:65"><dt>Sp. Atk</dt><dd>65</dd></div>
+        <div style="--v:110"><dt>Sp. Def</dt><dd>110</dd></div>
+        <div style="--v:30"><dt>Speed</dt><dd>30</dd></div>
+      </dl>
+      <p>2.1 m tall. 460 kg. Do not try to lift.</p>
+      <p>Wake gently, with a Poké Flute.</p>
+    </div>
+  </section>
+
+
+  <!-- ============ DINNER ============ -->
+  <section class="plum">
+    <h2 style="--w:150">Dinner</h2>
+    <p>Snorlax eats about 400 kg of food a day, then goes straight back to sleep. Each square is 1 kg. All 460 together are Snorlax, and the bright ones are one day's food.</p>
+    <div class="kilos" role="img" aria-label="460 squares, 400 of them filled in"></div>
+  </section>
+
+
+  <!-- ============ IN THE WAY ============ -->
+  <section class="rose">
+    <h2 style="--w:99.4">In the way</h2>
+    <p>It drops off in the middle of the road, and nobody gets past until it wakes up.</p>
+    <dl class="places">
+      <div><dt>Routes 12 and 16</dt><dd>Red, Blue, Yellow, FireRed and LeafGreen</dd></div>
+      <div><dt>Vermilion City</dt><dd>Gold and Silver</dd></div>
+      <div><dt>Route 7</dt><dd>X and Y</dd></div>
+    </dl>
+  </section>
+
+
+  <!-- ============ NAME ============ -->
+  <section class="plum">
+    <h2 style="--w:99.9">Snore, lax</h2>
+    <p>That's the whole name: snore, plus lax, which means lazy. It starts out as Munchlax and evolves once the two of you are good friends.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="next"><a href="https://zapdoas.com/">Zapdos has a page too, and it's much louder</a></p>
+  <p>This is a fan page, not an official one. Pokémon and Snorlax belong to Nintendo, Creatures and Game Freak.</p>
+  <p>Facts from <a href="https://pokemondb.net/pokedex/snorlax">Pokémon Database</a> and <a href="https://bulbapedia.bulbagarden.net/wiki/Snorlax_(Pok%C3%A9mon)">Bulbapedia</a>.</p>
+</footer>
+
+</body>
+</html>
